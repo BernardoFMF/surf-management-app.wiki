@@ -1,7 +1,17 @@
 # Welcome to the Surf Club Management Application wiki!
 
-![ESC logo](https://github.com/BernardoFMF/surf-management-app/blob/main/frontend/src/assets/data/logo-blue.svg)
-
+<div align="center" style="margin-bottom: 30px;">
+    <div style="margin-bottom: 30px">
+        <img src="./frontend/src/assets/data/logo-blue.svg" height="300px" alt="ESC logo" />    </div>
+    <div>
+        <a href="/LICENSE">
+            <img src="https://img.shields.io/badge/license-MIT%20license-brightgreen" />
+        </a>
+        <a href="../../graphs/contributors">
+            <img src="https://img.shields.io/github/contributors/BernardoFMF/surf-management-app" />
+        </a>
+    </div>
+</div>
 ## Motivation
 
 Managing an association and its members can be a difficult effort, especially without the right tools, one of these examples is Ericeira Surf Club, that uses a simple excel sheet to manage their members. 
