@@ -1,7 +1,7 @@
 # Welcome to the Surf Club Management Application wiki!
 
 
-## Background
+## Motivation
 
 Managing an association and its members can be a difficult effort, especially without the right tools, one of these examples is Ericeira Surf Club, that uses a simple excel sheet to manage their members. 
 
