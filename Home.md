@@ -8,7 +8,7 @@
         <a href="/LICENSE">
             <img src="https://img.shields.io/badge/license-MIT%20license-brightgreen" />
         </a>
-        <a href="../../graphs/contributors">
+        <a href="https://github.com/BernardoFMF/surf-management-app/graphs/contributors">
             <img src="https://img.shields.io/github/contributors/BernardoFMF/surf-management-app" />
         </a>
     </div>
