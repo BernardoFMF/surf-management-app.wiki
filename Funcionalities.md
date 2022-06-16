@@ -9,4 +9,7 @@ The following page presents all functionalities that the application will be cap
   * **Events**: Ability to add, edit, view and delete events.
   * **Attendance**: Ability to add, edit, view and delete attendances.
   * **Users Sports**: Ability to add, edit, view and delete the user sport association.
-* **Create, update and read quotas**: Ability to add, edit and view quotas. New members will automatically have the current quota in debt
+* **Create, update and read quotas**: Ability to add, edit and view quotas. New members will automatically have the current quota in debt.
+` Upload Club’s current data to the system: Ability to upload a file containing
+all the club’s information to Surf Club Management Application, structuring the data
+according to the prerequisites.`
