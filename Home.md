@@ -1,6 +1,6 @@
 # Welcome to the Surf Club Management Application wiki!
 
-![](https://github.com/BernardoFMF/surf-management-app/blob/main/frontend/src/assets/data/logo-blue.svg)
+![ESC logo](https://github.com/BernardoFMF/surf-management-app/blob/main/frontend/src/assets/data/logo-blue.svg)
 
 ## Motivation
 
