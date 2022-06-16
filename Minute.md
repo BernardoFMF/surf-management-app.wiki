@@ -1,28 +1,28 @@
-# 17 de Março
-Apresentação do projeto por parte do Orientador, esclarecimento de duvidas
-# 23 de Março
-Rétificações e discussão da proposta de projeto.
-# 25 de Março
-Esclarecimento de algumas duvidas quanto às funcionalidades do projecto com os representantes da ESC.
-# 29 de Março
-Discussão sobre o modelo de dados.
-# 1 de Abril
-Melhorias no modelo de dados.
-# 8 de Abril
-Duvidas na entidade quota e nos seus triggers.
-# 11 de Abril
-Esclarecimentos de quando e como seria gerado o QRCode para o cartão.
-# 21 de Abril
-Iniciação do frontend, esclarecimento de algumas duvidas.
-# 28 de Abril
-Demostração de alguns aspetos que foram avançados e que tinhamos duvidas.
-# 6 de Maio
-Duvidas na implementação da imagem do membro, principlamente na base de dados.
-# 17 de Maio 
-Apresentação para treino da demonstração de progresso.
-# 20 de Maio
-Duvidas na filtragem e paginação.
-# 27 de Maio
-Duvidas pontuais.
-# 6 de Junho
-Duvidas e esclarecimentos do Relatório.
+# March 17th
+Presentation of the project by the advisor, clarification of any doubts.
+# March 23rd
+Rectifications and discussion of the project proposal.
+# March 25th
+Clarification of some doubts about the project's functionalities with ESC representatives.
+# March 29th
+Discussion about the data model.
+# April 1st
+Improvements to the data model.
+# April 8th
+Doubts about the quota entity and its triggers.
+# April 11th
+Clarification of when and how the QRCode for the card would be generated.
+# April 21st
+Frontend initiation, clarification of some doubts.
+# April 28th
+Demonstration of some aspects that were made and clarifications about such changes.
+# May 6th
+Doubts in the implementation of the member image, mainly in the database.
+# May 17th
+Presentation for training the demonstration of progress.
+# May 20th
+Doubts in filtering and pagination.
+# May 27th
+Punctual doubts.
+# June 6th
+Doubts and clarifications of the report.
