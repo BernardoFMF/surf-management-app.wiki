@@ -5,7 +5,7 @@
         <img src="https://github.com/BernardoFMF/surf-management-app/blob/main/frontend/src/assets/data/logo-blue.svg" height="300px" alt="ESC logo" />    
     </div>
     <div>
-        <a href="/LICENSE">
+        <a href="https://github.com/BernardoFMF/surf-management-app/blob/main/LICENSE">
             <img src="https://img.shields.io/badge/license-MIT%20license-brightgreen" />
         </a>
         <a href="https://github.com/BernardoFMF/surf-management-app/graphs/contributors">
