@@ -8,6 +8,7 @@ The architecture of the developed system is described in this chapter, with its 
     </div>
 </div>
 
+
 The system is divided into two parts. The server is the major one, and it’s in charge of implementing the system’s logic, storing data, and providing an HTTP API that offers a set of capabilities to potential customers. The other part of the system’s is a web application that serves as a client for the server application, allowing users to interact with it via a graphical interface.
 
 This technique was adopted in order to accommodate the possibility of numerous types of user engagement, such as mobile or desktop applications. Clients do not need to maintain knowledge about the system or implement its logic in this way because these pieces are already available in the server.
