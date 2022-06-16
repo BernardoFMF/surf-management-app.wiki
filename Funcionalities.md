@@ -1,3 +1,5 @@
+# Funcionalities
+
 The following page presents all functionalities that the application will be capable of executing.
 
 * **Signup**: Non-members who want to join the club can do so by filling out an application.
