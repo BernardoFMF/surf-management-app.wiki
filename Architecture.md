@@ -2,7 +2,11 @@
 
 The architecture of the developed system is described in this chapter, with its components illustrated in the following figure:
 
-![General Architecture](https://github.com/BernardoFMF/surf-management-app/blob/main/docs/images_report/architecture.jpg)
+<div align="center" style="margin-bottom: 30px;">
+    <div style="margin-bottom: 30px">
+        <img src="https://github.com/BernardoFMF/surf-management-app/blob/main/docs/images_report/architecture.jpg" height="350px" alt="ESC logo" />    
+    </div>
+</div>
 
 The system is divided into two parts. The server is the major one, and it’s in charge of implementing the system’s logic, storing data, and providing an HTTP API that offers a set of capabilities to potential customers. The other part of the system’s is a web application that serves as a client for the server application, allowing users to interact with it via a graphical interface.
 
