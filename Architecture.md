@@ -12,6 +12,21 @@ A web application was chosen for the creation of a client application because it
 
 ***
 
+## Technologies
+
+The server side was developed in NodeJs [3] and uses the node-postgres [4] module for database access as well as the Express framework [5] for HTTP [6] requests.
+
+A PostgreSQL [7] relational database was utilized to store the data for this application. This Database Management System (DBMS) was chosen because of past expertise with it and the simplicity with which it can be hosted on the Heroku platform [8].
+
+The client side was built with ReactJs [9], a framework that enables for the building of high-performance responsive apps. The MUI library [10] is also used in the client application, which makes it easier to develop a responsive and intuitive user interface.
+
+To ensure well managed state of the frontend application the use of Redux Store [11] was required, since Redux provides a subscription mechanism which can be used by any other code. That said, it is most useful when combined with a declarative view implementation that can infer the UI updates from the state changes, such as React or one of the similar libraries available.
+
+Heroku was chosen as the platform to launch the app since it has built-in support for
+PostgreSQL based projects.
+
+***
+
 ## Backend
 
 The server application is an application that exposes a web API. This API serves as the central point of contact for all clients, meaning that all clients (web, mobile, etc.) connect with the same server application.
