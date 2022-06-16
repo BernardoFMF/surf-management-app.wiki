@@ -1,4 +1,4 @@
-# Welcome to the Surf Management Application wiki!
+# Welcome to the Surf Club Management Application wiki!
 
 
 ## Background
