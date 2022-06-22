@@ -33,3 +33,21 @@ The main aim of this project is to solve this problem creating a more modern env
 
 The project’s goal is the development of a system that pretends to solve the problems listed in the previous section of this page, by building a management application with features that allow the management of the associations members, keeping track of the sports they practice, their quotas and also the events organized.
 
+***
+
+You can try it online in here -> https://surf-management-app.herokuapp.com/
+
+Using the following dummy accounts:
+
+- **Admin**:
+    - **username**: afonsoribeiro
+    - **password**: 123
+
+- **User member**:
+    - **username**: joselopes
+    - **password**: 123
+
+- **Company member**:
+    - **username**: ripcurl
+    - **password**: 123
+
