@@ -35,7 +35,7 @@ The project’s goal is the development of a system that pretends to solve the p
 
 ***
 
-You can try it online in here -> https://surf-management-app.herokuapp.com/
+You can try the application online in here -> https://surf-management-app.herokuapp.com/
 
 Using the following dummy accounts:
 
