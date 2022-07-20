@@ -19,39 +19,16 @@ A web application was chosen for the creation of a client application because it
 
 ## Technologies
 
-The server side was developed in NodeJs [3] and uses the node-postgres [4] module for database access as well as the Express framework [5] for HTTP [6] requests.
+The server application, or backend, is an application that exposes a web API, and itwas developed using the Javascript programming language [4], the execution environmentNodeJS and uses the node-postgresmodule for database access as well as the Expressframework for HTTP requests. This API serves as the central point of contact for all clients, meaning that all clients (web, mobile, etc.) connect with the same server application.
 
-A PostgreSQL [7] relational database was utilized to store the data for this application. This Database Management System (DBMS) was chosen because of past expertise with it and the simplicity with which it can be hosted on the Heroku platform [8].
+Customers contact the different endpoints to access, change, or create the required resources, and here is also where all the system’s logic is implemented. An endpoint can be simplified as a pair consisting of a path and an HTTP method in which it the combination corresponds to a route in a server that will then carry out actions that correspond to its definition.
 
-The client side was built with ReactJs [9], a framework that enables for the building of high-performance responsive apps. The MUI library [10] is also used in the client application, which makes it easier to develop a responsive and intuitive user interface.
+A PostgreSQL relational database was utilized to store the data for this application. This Database Management System (DBMS) was chosen because of past expertise with it and the simplicity with which it can be hosted on the Heroku platform.
 
-To ensure well managed state of the frontend application the use of Redux Store [11] was required, since Redux provides a subscription mechanism which can be used by any other code. That said, it is most useful when combined with a declarative view implementation that can infer the UI updates from the state changes, such as React or one of the similar libraries available.
+The web application consists of a frontend application that aims to design a User Interface (UI) to access the resources made available by the backend. The client side was built with ReactJs, a framework that enables building high-performance responsive apps as it’s one of the most popular libraries for designing user interfaces. All views were designed using the Material-UI library to match design needs and industry standards.
 
-Heroku was chosen as the platform to launch the app since it has built-in support for
-PostgreSQL based projects.
+This web application is an SPA (Single Page Application) [3], which means it just has one HTML document that renders different pages over the application’s lifespan, depending on the path specified or the user interaction. An SPA was chosen over an Multi Page Application because an SPA is faster since most of its resources are only loaded once.
 
-***
+To ensure well managed state of the frontend application, the use of a Redux store [14] was required, since Redux provides a subscription mechanism which can be used by any other code. That said, it is most useful when combined with a declarative view implementation that can infer the UI updates from the state changes, such as React or one of the similar libraries available.
 
-## Backend
-
-The server application is an application that exposes a web API. This API serves as the central point of contact for all clients, meaning that all clients (web, mobile, etc.) connect with the same server application.
-
-Customers contact the different endpoints to access, change, or create the required resources, and here is also where all the system’s logic is implemented. 
-
-The Javascript programming language [12] and the NodeJS execution environment were used to create this application. A PostgreSQL relational database was utilized to hold the data for this application. 
-
-This Database Management System was chosen because of past expertise with it and the simplicity with which it can be hosted on the Heroku platform.
-
-***
-
-## Frontend
-
-The web application consists of a frontend application that aims to design a User Interface (UI) to access the resources made available by the backend.
-
-This web application is an SPA (Single Page Application) [13], which means it just has one HTML document that renders different pages over the application’s lifespan, depending on the path specified or the user interaction.
-
-A single-page app was chosen over a multi-page app because single-page apps are quicker since most of its resources are only loaded once. As mentioned briefly in the technologies chapter, the ReactJS library was utilized since it is now one of the most popular technologies for designing user interfaces.
-
-A Redux store was used to ensure well managed state of the frontend application. This is due to Redux having a subscription mechanism that allows for pages to render directly state changes that happen within the store.
-
-This module consists of a front-end application that aims to design a User Interface (UI) to access the resources made available by the backend. All pages were designed using the Material-UI framework and on mobile devices to match design needs and industry standards.
+Heroku was chosen as the platform to launch the app since it has built-in support for PostgreSQL based projects.
